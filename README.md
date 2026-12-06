@@ -16,7 +16,7 @@ and figuring out how software works.
 
 ## Technologies
 
-Languages: C++, Python, HTML, CSS, JavaScript
+Languages: C++, Python, HTML, CSS, JavaScript, SQL
 
 Tools: Git, GitHub, VS Code
 
